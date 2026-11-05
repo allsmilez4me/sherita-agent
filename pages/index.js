@@ -289,7 +289,7 @@ export default function Home() {
                 onMouseLeave={e => { if (input.trim() && !busy) e.currentTarget.style.background = C.gold; }}
               >Send →</button>
             </div>
-            <div style={{ textAlign: 'center', fontSize: '0.62rem', color: C.rule, marginTop: 10, letterSpacing: '0.06em' }}>Powered by Claude · Built by Sherita Grinter, PMP · CoS Certified</div>
+            <div style={{ textAlign: 'center', fontSize: '0.62rem', color: C.rule, marginTop: 10, letterSpacing: '0.06em' }}>Built by Sherita Grinter, PMP · CoS Certified</div>
           </div>
         </footer>
       </div>
