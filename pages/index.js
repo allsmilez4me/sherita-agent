@@ -3,7 +3,7 @@ import Head from 'next/head';
 
 const CHIPS = [
   "What AI has she actually built?",
-  "Show me her Anthropic certifications",
+  "Show me her certifications",
   "What is her biggest business impact?",
   "What do colleagues say about her?",
   "Why should I hire her?",
@@ -21,17 +21,30 @@ const CERTS = [
   "Claude Code in Action",
 ];
 
+const GOOGLE_CERTS = [
+  "Google AI Fundamentals — Google / Coursera, Dec 2026",
+  "Google AI for Brainstorming and Planning — Google / Coursera, Dec 2026",
+  "AI for Research and Insights — Google / Coursera, Dec 2026",
+  "Google Project Management Certificate — Google / Coursera, 2023",
+];
+
+const OTHER_CERTS = [
+  "PMP — Project Management Professional, PMI, 2023",
+  "ClickUp AI Expert Certification — ClickUp, 2025",
+];
 const BUILDS = [
-  "Microsoft Copilot Studio enterprise agent — architected from scratch, 80-page knowledge base, 38% adoption exceeding the 20–35% industry benchmark",
-  "Microsoft Power App for field sales time tracking + PowerBI integration — built and launched June 2026",
+  "AI Executive Team — multi-model routing architecture with specialized agentic agents, each with a defined role; propose-only execution (no agent acts without her approval); built for her own business operations outside corporate function",
+  "Microsoft Copilot Studio enterprise agent (CoStar/Homes.com) — architected from scratch, 80-page knowledge base structured for AI retrieval, 38% adoption exceeding the 20–35% industry benchmark",
+  "Microsoft Power App for field sales time tracking + Power BI integration — built with no developer support, iterated same-day from field feedback, June 2026",
   "AI agent for CoS Certified professional certification platform — in production using Claude",
   "This career agent — built independently in two days: system prompt architecture, Next.js front end, server-side API route, Vercel deployment",
 ];
 
 const STATS = [
   ["$2.3B", "Revenue Retained"],
-  ["$5.6M", "Annualized Impact"],
-  ["$100M", "ARR Enabled"],
+  ["$8.8M", "Annualized Platinum Sales"],
+  ["$100M+", "ARR Influenced"],
+  ["156K", "Sales Cockpit Views"],
   ["800+", "Reps Enabled"],
   ["6", "Anthropic Certs"],
 ];
